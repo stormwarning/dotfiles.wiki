@@ -1,3 +1,4 @@
+What other kinds of settings can we automate?
 ## Submodules
 ### Coda Modes
 * [bash](https://github.com/wwjamieson3/Coda2-bash-mode)
@@ -10,3 +11,6 @@ Can these symlink to Application Support folder?
 * Terminal
 * Iterm
 * Vim?
+
+What other apps need to get installed?
+Use [homebrew-cask](https://github.com/phinze/homebrew-cask)
