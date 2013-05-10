@@ -13,4 +13,5 @@ Can these symlink to Application Support folder?
 * Vim?
 
 What other apps need to get installed?
+## Applications
 Use [homebrew-cask](https://github.com/phinze/homebrew-cask)
