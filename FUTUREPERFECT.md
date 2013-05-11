@@ -10,6 +10,7 @@ Can these symlink to Application Support folder?
 ### Solarized
 * Coda
 * Terminal
+* XCode
 * Iterm
 * Vim?
 
