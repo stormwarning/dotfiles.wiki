@@ -14,7 +14,7 @@ Can these symlink to Application Support folder?
 * Vim?
 
 ### Lightroom
-Better to just have _catalog folder in Dropbox?
+Better to just have `_catalog` folder in Dropbox?
 * Develop presets (VSCO and Custom)
 * Export presets
 * Filename presets
