@@ -24,6 +24,9 @@ Better to just have `_catalog` folder in Dropbox?
 * Metadata presets
 * Watermarks
 
+### Hazel rules
+
+
 ## Applications
 What other apps need to get installed?
 Use [homebrew-cask](https://github.com/phinze/homebrew-cask)
