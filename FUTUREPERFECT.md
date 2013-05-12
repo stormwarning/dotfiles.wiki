@@ -30,3 +30,18 @@ Better to just have `_catalog` folder in Dropbox?
 ## Applications
 What other apps need to get installed?
 Use [homebrew-cask](https://github.com/phinze/homebrew-cask)
+* Alfred
+* Anvil
+* App Cleaner
+* CodeKit
+* Dropbox
+* Firefox
+* Google Chrome / Canary
+* ImageOptim
+* 1Password
+* Opera
+* Rdio
+* Skype
+* Sparrow
+* SuperDuper!
+* Transmit
