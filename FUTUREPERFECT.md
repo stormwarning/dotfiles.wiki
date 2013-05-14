@@ -4,6 +4,7 @@ What other kinds of settings can we automate?
 ### Coda Modes
 * [bash](https://github.com/wwjamieson3/Coda2-bash-mode)
 * [Wordpress](https://github.com/deryckoe/Wordpress-Syntax-Mode-for-Coda-2)
+* [Emmet](https://github.com/emmetio/Emmet.codaplugin)
 
 Can these symlink to Application Support folder?
 
