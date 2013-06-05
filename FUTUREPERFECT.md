@@ -9,7 +9,7 @@ What other kinds of settings can we automate?
 Can these symlink to Application Support folder?
 
 ### Solarized
-* Coda
+* [Coda](https://github.com/bobthecow/solarized-seestyle)
 * Terminal
 * XCode
 * Iterm
