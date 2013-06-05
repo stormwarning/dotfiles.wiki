@@ -24,7 +24,7 @@
         * `wget --no-check-certificate https://github.com/robbyrussell/oh-my-zsh/raw/master/tools/install.sh -O - | sh`
         * `brew install git`
     * Clone .dotfiles
-        * Copy zsh theme file (symlink doesn't work)
+        * `ln -f .dotfiles/zsh/sturm-drang.zsh-theme .oh-my-zsh/themes/sturm-drang.zsh-theme`
         * Run `.osx` to set OS-level prefs
     * Install Coda2
     * Install [CodeKit]
