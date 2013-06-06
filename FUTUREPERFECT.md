@@ -33,6 +33,7 @@ Better to just have `_catalog` folder in Dropbox?
 What other apps need to get installed?
 Use [homebrew-cask](https://github.com/phinze/homebrew-cask)
 > (Add `/opt/homebrew-cask/Caskroom/` to Alfred's index after installing)
+
 * Alfred
 * Anvil
 * App Cleaner
