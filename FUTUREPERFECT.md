@@ -7,6 +7,7 @@ What other kinds of settings can we automate?
 * [Emmet](https://github.com/emmetio/Emmet.codaplugin)
 
 Can these symlink to Application Support folder?
+(No, .modes are actually folders. Maybe a Hazel rule?)
 
 ### Solarized
 * [Coda](https://github.com/bobthecow/solarized-seestyle)
@@ -31,6 +32,7 @@ Better to just have `_catalog` folder in Dropbox?
 ## Applications
 What other apps need to get installed?
 Use [homebrew-cask](https://github.com/phinze/homebrew-cask)
+(Add `/opt/homebrew-cask/Caskroom/` too Alfred's index after installing)
 * Alfred
 * Anvil
 * App Cleaner
