@@ -19,7 +19,7 @@
         * `xcode-select --install`
     * Install [iTerm2] with Solarized theme
     * Install [Homebrew]
-        * `ruby -e "$(curl -fsSkL raw.github.com/mxcl/homebrew/go)"`
+        * `ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
     * Install oh-my-zsh
         * `brew install wget`
         * `wget --no-check-certificate https://github.com/robbyrussell/oh-my-zsh/raw/master/tools/install.sh -O - | sh`
