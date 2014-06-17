@@ -15,7 +15,8 @@
         * Sync Solarized, 1Password, wallpaper
     * Install [1Password] and browser extensions
 2. **Basic Environment**
-    * Install XCode
+    * Install Command-line Tools
+        * `xcode-select --install`
     * Install [iTerm2] with Solarized theme
     * Install [Homebrew]
         * `ruby -e "$(curl -fsSkL raw.github.com/mxcl/homebrew/go)"`
