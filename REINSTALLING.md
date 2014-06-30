@@ -17,7 +17,6 @@
 2. **Basic Environment**
     * Install Command-line Tools
         * `xcode-select --install`
-    * Install [iTerm2] with Solarized theme
     * Install [Homebrew]
         * `ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
     * Install oh-my-zsh
@@ -27,6 +26,10 @@
     * Clone .dotfiles
         * `ln -f .dotfiles/zsh/sturm-drang.zsh-theme .oh-my-zsh/themes/sturm-drang.zsh-theme`
         * Run `.osx` to set OS-level prefs
+    * Install toolchain
+        * `gem install sass`
+        * `brew install node`
+        * `npm install grunt-cli bower yo`
     * Install Coda2
     * Install [CodeKit]
     * Install [Tower]
